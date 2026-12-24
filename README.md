@@ -1,7 +1,7 @@
 # Baha Yenici
 
 Computer Engineering student (4th year) at Eastern Mediterranean University. I build mobile, web and AI products.
-Co-founder and technical lead of [CyprusGO](https://apps.apple.com/tr/app/cyprusgo/id6755345839) (on the App Store) and [Zeytin](https://zeytin.app).
+Co-founder and technical lead of [CyprusGO](https://apps.apple.com/tr/app/cyprusgo/id6755345839) and [Zeytin](https://apps.apple.com/tr/app/zeytin/id6844500250), both on the App Store.
 
 **Looking for a long-term software engineering internship.** Izmir / Famagusta
 
