@@ -1,27 +1,40 @@
-# Baha Yenici
+<p align="center">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/name-dark.png">
+<img src="assets/name-light.png" alt="Baha Yenici">
+</picture>
+</p>
 
-Computer Engineering student (4th year) at Eastern Mediterranean University. I build mobile, web and AI products.
-Co-founder and technical lead of [CyprusGO](https://apps.apple.com/tr/app/cyprusgo/id6755345839) and [Zeytin](https://apps.apple.com/tr/app/zeytin/id6844500250), both on the App Store.
+<p align="center">
+I build mobile, web and AI products. Co-founder and technical lead of <a href="https://apps.apple.com/tr/app/cyprusgo/id6755345839">CyprusGO</a> and <a href="https://apps.apple.com/tr/app/zeytin/id6844500250">Zeytin</a>.<br>
+4th-year Computer Engineering student at Eastern Mediterranean University.
+</p>
 
-**Looking for a long-term software engineering internship.** Izmir / Famagusta
+<p align="center"><b>Looking for a long-term software engineering internship.</b> Izmir / Famagusta</p>
 
-[Website](https://baha.is-a.dev) · [CV (PDF)](https://baha.is-a.dev/Baha-Yenici-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/bahayenici) · [Email](mailto:yenicibaha@gmail.com)
+<p align="center">
+<a href="https://baha.is-a.dev">Website</a> · <a href="https://baha.is-a.dev/Baha-Yenici-CV.pdf">CV</a> · <a href="https://www.linkedin.com/in/bahayenici">LinkedIn</a> · <a href="mailto:yenicibaha@gmail.com">Email</a>
+</p>
 
-## Selected projects
+<table>
+<tr>
+<td width="50%" align="center"><a href="https://apps.apple.com/tr/app/cyprusgo/id6755345839"><img src="assets/cyprusgo.png" alt="CyprusGO"></a><br><b><a href="https://apps.apple.com/tr/app/cyprusgo/id6755345839">CyprusGO</a></b><br>Public transport in Cyprus, in one app</td>
+<td width="50%" align="center"><a href="https://github.com/yenicibaha/zeytin-app"><img src="assets/zeytin.png" alt="Zeytin"></a><br><b><a href="https://github.com/yenicibaha/zeytin-app">Zeytin</a></b> · <a href="https://apps.apple.com/tr/app/zeytin/id6844500250">App Store</a><br>Discounted end-of-day food in Izmir</td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="https://github.com/yenicibaha/2359.party"><img src="assets/party.png" alt="23.59 PARTY"></a><br><b><a href="https://github.com/yenicibaha/2359.party">23.59 PARTY</a></b> · <a href="https://2359.party">live</a><br>New Year party with 15 multiplayer games</td>
+<td width="50%" align="center"><a href="https://github.com/yenicibaha/birakgez"><img src="assets/birakgez.png" alt="BırakGez"></a><br><b><a href="https://github.com/yenicibaha/birakgez">BırakGez</a></b> · <a href="https://baha.is-a.dev/birakgez/">demo</a><br>Leave your bags at a local shop</td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="https://github.com/yenicibaha/knowmyboo"><img src="assets/knowmyboo.png" alt="Know My BOO!"></a><br><b><a href="https://github.com/yenicibaha/knowmyboo">Know My BOO!</a></b> · <a href="https://knowmyboo.com">live</a><br>Your relationship's year in review</td>
+<td width="50%" align="center"><a href="https://github.com/yenicibaha/ajans"><img src="assets/ajans.png" alt="AJANS"></a><br><b><a href="https://github.com/yenicibaha/ajans">AJANS</a></b><br>A software studio staffed by AI agents</td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="https://github.com/yenicibaha/skyridge"><img src="assets/skyridge.jpg" alt="SkyRidge"></a><br><b><a href="https://github.com/yenicibaha/skyridge">SkyRidge</a></b><br>Party game on floating islands</td>
+<td width="50%" align="center"><a href="https://github.com/yenicibaha/almost-abroad"><img src="assets/almost-abroad.jpg" alt="Almost Abroad"></a><br><b><a href="https://github.com/yenicibaha/almost-abroad">Almost Abroad</a></b><br>Co-op road trip in a terrible car</td>
+</tr>
+</table>
 
-| Project | What it is | Built with |
-|---|---|---|
-| [Zeytin](https://github.com/yenicibaha/zeytin-app) ([App Store](https://apps.apple.com/tr/app/zeytin/id6844500250)) | Food rescue app for Izmir: surprise bags, map and QR pickup | Flutter, Firebase, TypeScript |
-| [23.59 PARTY](https://github.com/yenicibaha/2359.party) ([live](https://2359.party)) | Browser party with 15 real-time multiplayer 3D games | Node.js, WebSocket, SQLite, three.js |
-| [BırakGez](https://github.com/yenicibaha/birakgez) ([demo](https://baha.is-a.dev/birakgez/)) | Luggage storage marketplace: web app, mobile app and server | Flutter, Node.js, SQLite, MapLibre |
-| [Know My BOO!](https://github.com/yenicibaha/knowmyboo) ([live](https://knowmyboo.com)) | Two-phone quiz with end-to-end encrypted rooms, in 11 languages | JavaScript, Web Crypto, Docker |
-| [AJANS](https://github.com/yenicibaha/ajans) | Multi-agent orchestration with a task queue, model routing and a QA gate | Python, Node.js |
-| [SkyRidge](https://github.com/yenicibaha/skyridge) | Physics-based party game on floating islands, made by a team of two | Unity 6, C# |
-| [Almost Abroad](https://github.com/yenicibaha/almost-abroad) | Co-op road trip game for 1 to 4 players | Godot, GDScript |
-| [Drift Meet](https://github.com/yenicibaha/drift-meet) | Multiplayer drift and racing game for Roblox | Luau, Rojo |
-| [Todo App](https://github.com/yenicibaha/todo_app) | Full-stack to-do list with a REST API | React, Express, SQLite |
-| [Registration Form](https://github.com/yenicibaha/registration-task) | Sign-up form with image preview and a welcome page | React, React Router |
+<p align="center">Also: <a href="https://github.com/yenicibaha/drift-meet">Drift Meet</a> · <a href="https://github.com/yenicibaha/todo_app">Todo App</a> · <a href="https://github.com/yenicibaha/registration-task">Registration Form</a></p>
 
-## Tools I work with
-
-JavaScript, TypeScript, Dart, Python, SQL · Flutter, React, React Native · Node.js, FastAPI, Strapi · PostgreSQL, MongoDB, Firebase · LangChain, LangGraph · Docker, Cloudflare, Maestro
+<p align="center"><sub>Flutter · React · TypeScript · Node.js · Python · FastAPI · Firebase · PostgreSQL · LangGraph · Docker</sub></p>
