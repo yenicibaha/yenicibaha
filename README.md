@@ -39,7 +39,7 @@ I build mobile, web and AI products. Co-founder and technical lead of <a href="h
 </tr>
 <tr>
 <td width="50%" align="center"><a href="https://github.com/yenicibaha/roadfolio"><img src="assets/roadfolio.jpg" alt="roadfolio"></a><br><b><a href="https://github.com/yenicibaha/roadfolio">roadfolio</a></b> · <a href="https://baha.is-a.dev/roadfolio/">demo</a><br>A 3D portfolio template for any profession</td>
-<td width="50%" align="center"><a href="https://github.com/yenicibaha/app-artman"><img src="assets/app-artman.jpg" alt="app-artman"></a><br><b><a href="https://github.com/yenicibaha/app-artman">app-artman</a></b> · <a href="https://baha.is-a.dev/app-artman/">demo</a><br>A link page where all your work gets a flat</td>
+<td width="50%" align="center"><a href="https://github.com/yenicibaha/app-artment-portfolio"><img src="assets/app-artment.jpg" alt="App-artment Portfolio"></a><br><b><a href="https://github.com/yenicibaha/app-artment-portfolio">App-artment Portfolio</a></b> · <a href="https://baha.is-a.dev/app-artment/">demo</a><br>A portfolio template where all your work gets a flat</td>
 </tr>
 <tr>
 <td colspan="2" align="center"><a href="https://github.com/yenicibaha/aerhold"><img src="assets/aerhold.jpg" alt="Aerhold" width="50%"></a><br><b><a href="https://github.com/yenicibaha/aerhold">Aerhold</a></b><br>Online base defence game by İsba Studio</td>
